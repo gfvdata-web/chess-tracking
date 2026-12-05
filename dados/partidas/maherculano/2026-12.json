@@ -541,6 +541,56 @@
     131.1
    ],
    "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.12.04\"]\n[Round \"-\"]\n[White \"LeonodAlex\"]\n[Black \"maherculano\"]\n[Result \"1-0\"]\n[CurrentPosition \"6k1/1pN2pp1/p7/2N4p/P6P/4K3/B7/Q7 b - - 0 34\"]\n[Timezone \"UTC\"]\n[ECO \"A00\"]\n[ECOUrl \"https://www.chess.com/openings/Undefined\"]\n[UTCDate \"2026.12.04\"]\n[UTCTime \"00:05:57\"]\n[WhiteElo \"373\"]\n[BlackElo \"355\"]\n[TimeControl \"300\"]\n[Termination \"LeonodAlex won by resignation\"]\n[StartTime \"00:05:57\"]\n[EndDate \"2026.12.04\"]\n[EndTime \"00:11:52\"]\n[Link \"https://www.chess.com/game/live/188663320914\"]\n\n1. h4 {[%clk 0:04:58.4]} 1... Nf6 {[%clk 0:04:57.4]} 2. Nf3 {[%clk 0:04:56.8]} 2... h6 {[%clk 0:04:47.8]} 3. a4 {[%clk 0:04:52.8]} 3... e6 {[%clk 0:04:44.1]} 4. b4 {[%clk 0:04:48.5]} 4... Bxb4 {[%clk 0:04:40]} 5. c3 {[%clk 0:04:45.9]} 5... Bd6 {[%clk 0:04:36]} 6. Ba3 {[%clk 0:04:32.7]} 6... O-O {[%clk 0:04:32.8]} 7. d4 {[%clk 0:04:25.5]} 7... Qe7 {[%clk 0:04:26.9]} 8. e3 {[%clk 0:04:14.1]} 8... Nc6 {[%clk 0:04:23.5]} 9. Bb5 {[%clk 0:04:12]} 9... Na5 {[%clk 0:04:19.4]} 10. Bb4 {[%clk 0:04:06]} 10... Bxb4 {[%clk 0:04:13.2]} 11. cxb4 {[%clk 0:04:04.8]} 11... Qxb4+ {[%clk 0:04:06.3]} 12. Qd2 {[%clk 0:03:48.7]} 12... Nb3 {[%clk 0:04:03.9]} 13. Qxb4 {[%clk 0:03:44.9]} 13... Nxa1 {[%clk 0:03:59.9]} 14. Qb2 {[%clk 0:03:40.1]} 14... c6 {[%clk 0:03:53.3]} 15. Bc4 {[%clk 0:03:35.2]} 15... Ne4 {[%clk 0:03:45.3]} 16. Nbd2 {[%clk 0:03:28.4]} 16... Nf6 {[%clk 0:03:33.5]} 17. Qxa1 {[%clk 0:03:26.4]} 17... d5 {[%clk 0:03:31.3]} 18. Ba2 {[%clk 0:03:23.1]} 18... e5 {[%clk 0:03:25.8]} 19. dxe5 {[%clk 0:03:20.9]} 19... Ng4 {[%clk 0:03:21.3]} 20. e4 {[%clk 0:03:04.8]} 20... d4 {[%clk 0:03:14.7]} 21. Nxd4 {[%clk 0:03:02.5]} 21... Nxe5 {[%clk 0:03:13.2]} 22. f4 {[%clk 0:02:49.9]} 22... Nd3+ {[%clk 0:03:08.2]} 23. Ke2 {[%clk 0:02:44.7]} 23... Nxf4+ {[%clk 0:03:07]} 24. Ke3 {[%clk 0:02:41.7]} 24... Nxg2+ {[%clk 0:02:59.5]} 25. Kf3 {[%clk 0:02:38]} 25... Bh3 {[%clk 0:02:50.7]} 26. Rxh3 {[%clk 0:02:35.9]} 26... Rae8 {[%clk 0:02:40.7]} 27. Kxg2 {[%clk 0:02:33.5]} 27... Rxe4 {[%clk 0:02:38.8]} 28. Nxe4 {[%clk 0:02:32.2]} 28... Re8 {[%clk 0:02:36.5]} 29. Re3 {[%clk 0:02:30.1]} 29... c5 {[%clk 0:02:34.6]} 30. Nb5 {[%clk 0:02:26.5]} 30... a6 {[%clk 0:02:32.2]} 31. Nc7 {[%clk 0:02:24.2]} 31... Re7 {[%clk 0:02:29]} 32. Kf3 {[%clk 0:02:13.6]} 32... h5 {[%clk 0:02:18.7]} 33. Nxc5 {[%clk 0:02:12.3]} 33... Rxe3+ {[%clk 0:02:16.9]} 34. Kxe3 {[%clk 0:02:11.1]} 1-0\n"
+  },
+  {
+   "uuid": "3467c724-f042-11f1-b839-734f5801000f",
+   "url": "https://www.chess.com/game/live/188750451696",
+   "fim_utc": "2026-12-05T00:25:29Z",
+   "inicio_utc": "2026-12-05T00:24:16Z",
+   "data_local": "2026-12-04",
+   "hora_local": 21,
+   "dia_semana": 4,
+   "ritmo": "blitz",
+   "controle": "300",
+   "variante": "chess",
+   "ranqueada": true,
+   "cor": "brancas",
+   "adversario": "JaR1706",
+   "meu_rating": 347,
+   "adv_rating": 372,
+   "resultado": "derrota",
+   "motivo": "saiu_da_partida",
+   "codigo_resultado": {
+    "meu": "abandoned",
+    "adversario": "win"
+   },
+   "eco": "C20",
+   "abertura": "King's Pawn Opening",
+   "abertura_url": "https://www.chess.com/openings/Kings-Pawn-Opening-1...e5",
+   "abertura_familia": "King's Pawn Opening",
+   "lances": 8,
+   "meios_lances": 16,
+   "precisao": null,
+   "precisao_adv": null,
+   "relogios": [
+    295.4,
+    298.8,
+    293.4,
+    297.4,
+    288.9,
+    296.4,
+    283.9,
+    294.6,
+    279.4,
+    292.3,
+    277.9,
+    290.5,
+    276.4,
+    288.5,
+    274.7,
+    283.3
+   ],
+   "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.12.05\"]\n[Round \"-\"]\n[White \"maherculano\"]\n[Black \"JaR1706\"]\n[Result \"0-1\"]\n[CurrentPosition \"r3kb1r/ppp1qp1p/2np2p1/4p1Nn/4P3/2P4P/PP1P1P1P/RNB1KB1R w KQkq - 1 9\"]\n[Timezone \"UTC\"]\n[ECO \"C20\"]\n[ECOUrl \"https://www.chess.com/openings/Kings-Pawn-Opening-1...e5\"]\n[UTCDate \"2026.12.05\"]\n[UTCTime \"00:24:16\"]\n[WhiteElo \"347\"]\n[BlackElo \"372\"]\n[TimeControl \"300\"]\n[Termination \"JaR1706 won - game abandoned\"]\n[StartTime \"00:24:16\"]\n[EndDate \"2026.12.05\"]\n[EndTime \"00:25:29\"]\n[Link \"https://www.chess.com/game/live/188750451696\"]\n\n1. e4 {[%clk 0:04:55.4]} 1... e5 {[%clk 0:04:58.8]} 2. Qh5 {[%clk 0:04:53.4]} 2... Qe7 {[%clk 0:04:57.4]} 3. Nf3 {[%clk 0:04:48.9]} 3... Nf6 {[%clk 0:04:56.4]} 4. Qf5 {[%clk 0:04:43.9]} 4... g6 {[%clk 0:04:54.6]} 5. Qh3 {[%clk 0:04:39.4]} 5... Nc6 {[%clk 0:04:52.3]} 6. c3 {[%clk 0:04:37.9]} 6... d6 {[%clk 0:04:50.5]} 7. Ng5 {[%clk 0:04:36.4]} 7... Bxh3 {[%clk 0:04:48.5]} 8. gxh3 {[%clk 0:04:34.7]} 8... Nh5 {[%clk 0:04:43.3]} 0-1\n"
   }
  ]
 }
