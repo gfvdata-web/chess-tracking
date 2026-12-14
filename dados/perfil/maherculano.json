@@ -51,9 +51,9 @@
   },
   "chess_blitz": {
    "last": {
-    "rating": 339,
-    "date": 1797113654,
-    "rd": 38
+    "rating": 379,
+    "date": 1797207701,
+    "rd": 37
    },
    "best": {
     "rating": 425,
@@ -61,8 +61,8 @@
     "game": "https://www.chess.com/game/live/184114808524"
    },
    "record": {
-    "win": 149,
-    "loss": 147,
+    "win": 154,
+    "loss": 148,
     "draw": 5
    }
   }
