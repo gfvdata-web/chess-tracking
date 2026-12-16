@@ -16,9 +16,9 @@
  "stats": {
   "chess_daily": {
    "last": {
-    "rating": 851,
-    "date": 1797287131,
-    "rd": 51
+    "rating": 845,
+    "date": 1797388375,
+    "rd": 50
    },
    "best": {
     "rating": 1200,
@@ -27,7 +27,7 @@
    },
    "record": {
     "win": 153,
-    "loss": 136,
+    "loss": 137,
     "draw": 3,
     "time_per_move": 7728,
     "timeout_percent": 7
