@@ -17,7 +17,7 @@
   "chess_daily": {
    "last": {
     "rating": 859,
-    "date": 1797518526,
+    "date": 1797562805,
     "rd": 50
    },
    "best": {
@@ -29,8 +29,8 @@
     "win": 155,
     "loss": 137,
     "draw": 3,
-    "time_per_move": 7669,
-    "timeout_percent": 6
+    "time_per_move": 7671,
+    "timeout_percent": 7
    }
   },
   "chess960_daily": {
@@ -48,7 +48,7 @@
     "win": 1,
     "loss": 6,
     "draw": 0,
-    "time_per_move": 7669,
+    "time_per_move": 7671,
     "timeout_percent": 0
    }
   },
