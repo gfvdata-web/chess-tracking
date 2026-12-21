@@ -3783,7 +3783,7 @@
    "variante": "chess",
    "ranqueada": true,
    "cor": "brancas",
-   "adversario": "gamesfontesbrasil",
+   "adversario": "Larpchessgamesfontes",
    "meu_rating": 409,
    "adv_rating": 385,
    "resultado": "vitoria",
@@ -3832,7 +3832,7 @@
     210.6,
     207.6
    ],
-   "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.12.19\"]\n[Round \"-\"]\n[White \"maherculano\"]\n[Black \"gamesfontesbrasil\"]\n[Result \"1-0\"]\n[CurrentPosition \"Qn6/p1ppk2p/8/5p2/6B1/N7/PP1P1P2/R1B1K1bR w KQ f6 0 16\"]\n[Timezone \"UTC\"]\n[ECO \"C20\"]\n[ECOUrl \"https://www.chess.com/openings/Kings-Pawn-Opening-1...e5\"]\n[UTCDate \"2026.12.19\"]\n[UTCTime \"11:15:12\"]\n[WhiteElo \"409\"]\n[BlackElo \"385\"]\n[TimeControl \"300\"]\n[Termination \"maherculano won by resignation\"]\n[StartTime \"11:15:12\"]\n[EndDate \"2026.12.19\"]\n[EndTime \"11:18:35\"]\n[Link \"https://www.chess.com/game/live/756115bf-fb9d-11f1-bd0a-8e8e3501000f\"]\n\n1. e4 {[%clk 0:04:59.2]} 1... e5 {[%clk 0:04:58.9]} 2. Qh5 {[%clk 0:04:58.2]} 2... Nf6 {[%clk 0:04:53.9]} 3. Qxe5+ {[%clk 0:04:55.3]} 3... Qe7 {[%clk 0:04:51.6]} 4. Qg3 {[%clk 0:04:53]} 4... Qxe4+ {[%clk 0:04:50.5]} 5. Be2 {[%clk 0:04:51.8]} 5... Qxc2 {[%clk 0:04:47.1]} 6. Na3 {[%clk 0:04:50]} 6... Qa4 {[%clk 0:04:34.1]} 7. Nh3 {[%clk 0:04:43.1]} 7... Bd6 {[%clk 0:04:32.7]} 8. Qxg7 {[%clk 0:04:22.1]} 8... Rg8 {[%clk 0:04:15.9]} 9. Qxf6 {[%clk 0:04:20.5]} 9... Rxg2 {[%clk 0:04:14]} 10. Qh8+ {[%clk 0:04:13.2]} 10... Ke7 {[%clk 0:04:12.2]} 11. Qxc8 {[%clk 0:03:55.9]} 11... Qg4 {[%clk 0:04:03.2]} 12. Qxb7 {[%clk 0:03:42.7]} 12... Rg1+ {[%clk 0:04:01.1]} 13. Nxg1 {[%clk 0:03:37.7]} 13... Bxh2 {[%clk 0:03:44.2]} 14. Qxa8 {[%clk 0:03:34.9]} 14... Bxg1 {[%clk 0:03:30.5]} 15. Bxg4 {[%clk 0:03:30.6]} 15... f5 {[%clk 0:03:27.6]} 1-0\n"
+   "pgn": "[Event \"Live Chess\"]\n[Site \"Chess.com\"]\n[Date \"2026.12.19\"]\n[Round \"-\"]\n[White \"maherculano\"]\n[Black \"Larpchessgamesfontes\"]\n[Result \"1-0\"]\n[CurrentPosition \"Qn6/p1ppk2p/8/5p2/6B1/N7/PP1P1P2/R1B1K1bR w KQ f6 0 16\"]\n[Timezone \"UTC\"]\n[ECO \"C20\"]\n[ECOUrl \"https://www.chess.com/openings/Kings-Pawn-Opening-1...e5\"]\n[UTCDate \"2026.12.19\"]\n[UTCTime \"11:15:12\"]\n[WhiteElo \"409\"]\n[BlackElo \"385\"]\n[TimeControl \"300\"]\n[Termination \"maherculano won by resignation\"]\n[StartTime \"11:15:12\"]\n[EndDate \"2026.12.19\"]\n[EndTime \"11:18:35\"]\n[Link \"https://www.chess.com/game/live/756115bf-fb9d-11f1-bd0a-8e8e3501000f\"]\n\n1. e4 {[%clk 0:04:59.2]} 1... e5 {[%clk 0:04:58.9]} 2. Qh5 {[%clk 0:04:58.2]} 2... Nf6 {[%clk 0:04:53.9]} 3. Qxe5+ {[%clk 0:04:55.3]} 3... Qe7 {[%clk 0:04:51.6]} 4. Qg3 {[%clk 0:04:53]} 4... Qxe4+ {[%clk 0:04:50.5]} 5. Be2 {[%clk 0:04:51.8]} 5... Qxc2 {[%clk 0:04:47.1]} 6. Na3 {[%clk 0:04:50]} 6... Qa4 {[%clk 0:04:34.1]} 7. Nh3 {[%clk 0:04:43.1]} 7... Bd6 {[%clk 0:04:32.7]} 8. Qxg7 {[%clk 0:04:22.1]} 8... Rg8 {[%clk 0:04:15.9]} 9. Qxf6 {[%clk 0:04:20.5]} 9... Rxg2 {[%clk 0:04:14]} 10. Qh8+ {[%clk 0:04:13.2]} 10... Ke7 {[%clk 0:04:12.2]} 11. Qxc8 {[%clk 0:03:55.9]} 11... Qg4 {[%clk 0:04:03.2]} 12. Qxb7 {[%clk 0:03:42.7]} 12... Rg1+ {[%clk 0:04:01.1]} 13. Nxg1 {[%clk 0:03:37.7]} 13... Bxh2 {[%clk 0:03:44.2]} 14. Qxa8 {[%clk 0:03:34.9]} 14... Bxg1 {[%clk 0:03:30.5]} 15. Bxg4 {[%clk 0:03:30.6]} 15... f5 {[%clk 0:03:27.6]} 1-0\n"
   },
   {
    "uuid": "1db48b7f-fc5f-11f1-82f6-5410fc01000f",
