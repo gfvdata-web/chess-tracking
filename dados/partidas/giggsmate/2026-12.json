@@ -4874,8 +4874,8 @@
    "abertura_familia": "Caro-Kann Defense",
    "lances": 21,
    "meios_lances": 42,
-   "precisao": null,
-   "precisao_adv": null,
+   "precisao": 51.69,
+   "precisao_adv": 64.63,
    "relogios": [
     3.0,
     4.7,
