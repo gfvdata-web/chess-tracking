@@ -5,7 +5,7 @@ name: Atualizar partidas
 # retrata o mês corrente, analisa com Stockfish (binário oficial, versão fixada) as partidas ainda não
 # analisadas (mais novas primeiro, com orçamento de tempo — o que faltar fica
 # para a próxima execução), regenera docs/dados/ e commita só se algo mudou.
-# O GitHub Pages (branch main, pasta /docs) republica sozinho a cada push.
+# O Cloudflare Pages (projeto chess-tracking, branch main, pasta docs) republica sozinho a cada push.
 #
 # Horário: 09:17 UTC (06:17 em Brasília) — de madrugada no Brasil, depois das
 # partidas da noite; o minuto quebrado evita o pico de jobs agendados em :00.

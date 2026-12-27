@@ -14,10 +14,8 @@ estática, com seletor de jogador no topo, com:
   filtros, e o **visualizador lance a lance** de qualquer partida, com relógio, saldo de
   material e — quando a partida já foi analisada pelo **Stockfish** — avaliação, classificação
   de cada lance (imprecisão/erro/erro grave), melhor lance e comentário em português;
-- **aba Treino** (`treino.html`): as posições logo antes de cada erro grave do jogador, para achar o
-  lance certo no tabuleiro — com dica, solução, filtro por ritmo e fase, e revisão das erradas.
 
-**Página publicada:** https://gfvdata-web.github.io/chess-tracking/
+**Página publicada:** https://chesstracking.gfvdata.com/ (Cloudflare Pages, projeto `chess-tracking`)
 
 > 📄 Etapas do pipeline, formato dos dados e decisões: **[CONTEXTO.md](CONTEXTO.md)**
 
@@ -85,7 +83,7 @@ roda todo dia às 09:17 UTC (06:17 em Brasília):
    um não usa passa para o seguinte. Analisa as partidas ainda não analisadas, das mais novas
    para as mais antigas; o que faltar fica para a execução seguinte;
 3. commita `dados/` e `docs/dados/` **só se algo mudou** (sem partida nova, sem commit);
-4. o GitHub Pages (branch `main`, pasta `/docs`) republica a página a cada push.
+4. o Cloudflare Pages (projeto `chess-tracking`, branch `main`, pasta `docs`) republica a página a cada push.
 
 Para atualizar na hora: aba **Actions → Atualizar partidas → Run workflow** (dá para rebaixar
 todo o histórico, escolher os minutos de análise e rodar só uma conta), ou pela linha de comando:
@@ -104,10 +102,8 @@ gh workflow run atualizar-partidas.yml -f orcamento=45
 | `src/analise/tabuleiro.py` | 4 | Reproduz a partida (python-chess): posições, material, padrões |
 | `src/analise/motor.py` | 4 | Stockfish incremental → `dados/analises/<usuario>/AAAA-MM.json` |
 | `src/analise/comentarios.py` | 4 | Classificação, comentários e precisão a partir da análise |
-| `src/analise/treino.py` | 4 | Critério das posições de treino (erro grave sem estar perdido) |
 | `src/publicacao/painel.py` | 5 | Gera `docs/dados/<usuario>/` (tabela de partidas + lances por mês) e o índice `docs/dados/jogadores.json` |
-| `src/publicacao/treino.py` | 5 | Gera `docs/dados/<usuario>/treino.json` (posições, lances legais, soluções) |
-| `docs/` | 6 | Página estática: `js/jogador.js` (seletor de jogador) + `index.html` e `partidas.html` + `js/app.js` (estatísticas e lista, mesmos filtros) + `js/visualizador.js` (partida lance a lance); `treino.html` + `js/treino.js` |
+| `docs/` | 6 | Página estática: `js/jogador.js` (seletor de jogador) + `index.html` e `partidas.html` + `js/app.js` (estatísticas e lista, mesmos filtros) + `js/visualizador.js` (partida lance a lance) |
 
 ## Licença dos dados
 

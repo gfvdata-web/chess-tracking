@@ -143,22 +143,6 @@ A página combina esses fatos nos **padrões de vitória e derrota** (`PADROES` 
 - Precisão por jogador pelo método do Lichess (média ponderada pela volatilidade + média
   harmônica). Fica em geral alguns pontos acima da precisão do Chess.com.
 
-### Treino — `treino.py` (análise) e `publicacao/treino.py`
-
-- Posição de treino = a posição antes de um lance meu em que a minha chance de vitória caiu
-  ≥ 15 p.p. (erro grave), desde que eu tivesse ≥ 10% de chance antes (errar numa posição já
-  perdida não ensina nada). Só xadrez padrão.
-- O motor calcula, depois da análise principal e dentro do mesmo orçamento, as 3 melhores
-  jogadas dessas posições (`multipv 3`, mesmo limite de nós) e grava em `alt` da análise da partida.
-- Lances aceitos no treino: o melhor lance da análise principal + alternativas do multipv que
-  perdem no máximo 5 p.p. de chance em relação à melhor. Sem `alt` ainda, só o melhor lance vale.
-- Página: `treino.html` + `js/treino.js`. O tabuleiro só permite lances legais (lista gerada
-  pelo python-chess), 3 tentativas, dica (peça a mexer), solução com a linha do motor e o que
-  foi jogado na partida. Progresso no `localStorage` (chave `treino-progresso-v1:<usuario>`;
-  a chave antiga, sem usuário, é migrada para giggsmate na primeira visita); acerto só
-  conta de primeira e sem dica — o resto volta em "Revisar erradas". Link direto:
-  `treino.html#<uuid>:<ply>`.
-
 ## Publicação: `docs/dados/`
 
 Na raiz, `jogadores.json` (índice para o seletor: usuário, nome com a grafia da URL do perfil,
@@ -170,7 +154,6 @@ removidas na publicação.
 |---|---|
 | `partidas.json` | tabela colunar `{colunas, linhas}` sem PGN, uma linha por partida: dados da partida, métricas de tempo, fatos de tabuleiro e resumo do motor |
 | `jogos/AAAA-MM.json` | por partida (`uuid`): `fi` posição inicial, `san`/`uci`/`fen` por meio-lance, `clk` relógio, `sal` saldo de material; se analisada, `av`, `mu` (melhor lance), `cl` (classe), `cm` (comentário), `mel` (melhor em SAN), `res` (resumo). Carregado sob demanda pelo visualizador |
-| `treino.json` | posições de treino: FEN, lances legais (`dests`), lance jogado, melhor, aceitos, linha do motor, chance antes/depois e contexto da partida |
 | `perfil.json` | perfil, stats por ritmo, usuário e fuso |
 | `gerado.json` (raiz) | carimbo da última geração **com mudança** em qualquer jogador (evita commit diário vazio) |
 
@@ -180,13 +163,13 @@ restante no fim (meu e do adversário) e `apuro` = ficou com < 10% do tempo-base
 
 ## Página
 
-Três abas: `docs/index.html` (Estatísticas), `docs/partidas.html` (Partidas: lista + visualizador) e
-`docs/treino.html`. As duas primeiras usam o mesmo `js/app.js` com os mesmos filtros de ritmo e
+Duas abas: `docs/index.html` (Estatísticas) e `docs/partidas.html` (Partidas: lista + visualizador).
+As duas usam o mesmo `js/app.js` com os mesmos filtros de ritmo e
 período (`<body data-pagina>` diz qual é); clicar num padrão ou numa abertura nas Estatísticas abre
 a aba Partidas já filtrada (`?ritmo=&periodo=|de=&ate=&padrao=|busca=`, lidos e limpos da URL).
 `js/visualizador.js`
 (partida lance a lance, com o tabuleiro [chessground](https://github.com/lichess-org/chessground)
-10.4.0 via jsDelivr) + `css/estilo.css`, Chart.js 4.4.3 via jsDelivr, GoatCounter.
+10.4.0 via jsDelivr) + `css/estilo.css`, Chart.js 4.4.3 via jsDelivr, GoatCounter (caminho prefixado com `/chess-tracking`, porque o site está em domínio próprio).
 Jogador na URL: `?j=<usuario>` (sem ele, ou com uma conta que não existe, abre o primeiro do
 `jogadores.json`); `js/jogador.js` monta o seletor e mantém o `?j=` nas abas.
 Link direto para uma partida: `partidas.html?j=<usuario>#partida=<uuid>&lance=<n>` (links antigos

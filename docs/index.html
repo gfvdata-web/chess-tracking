@@ -7,6 +7,7 @@
   <meta name="description" content="Histórico e estatísticas de partidas no Chess.com de um grupo de jogadores, atualizado diariamente." />
   <link rel="stylesheet" href="css/estilo.css" />
   <script>try{var t=localStorage.getItem("tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+  <script>window.goatcounter = { path: (p) => "/chess-tracking" + p };</script>
   <script data-goatcounter="https://gfvdata.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body data-pagina="estatisticas">
@@ -34,7 +35,6 @@
       <nav class="abas" aria-label="Seções">
         <a class="aba" href="./" aria-current="page">Estatísticas</a>
         <a class="aba" href="partidas.html">Partidas</a>
-        <a class="aba" href="treino.html">Treino</a>
       </nav>
     </div>
   </header>
@@ -137,7 +137,6 @@
         <div class="card">
           <h3>Onde saem os seus erros graves</h3>
           <p class="nota" id="nota-erros"></p>
-          <p class="nota"><a href="treino.html">Treinar as posições desses erros →</a></p>
           <div class="area-grafico area-grafico--media"><canvas id="g-erros"></canvas></div>
           <details class="dados" id="t-erros"><summary>Ver dados</summary></details>
         </div>
