@@ -16,8 +16,8 @@
  "stats": {
   "chess_daily": {
    "last": {
-    "rating": 843,
-    "date": 1798386912,
+    "rating": 849,
+    "date": 1798470459,
     "rd": 49
    },
    "best": {
@@ -26,7 +26,7 @@
     "game": "https://www.chess.com/game/daily/1053887912"
    },
    "record": {
-    "win": 160,
+    "win": 161,
     "loss": 143,
     "draw": 3,
     "time_per_move": 7748,
@@ -88,9 +88,9 @@
   },
   "chess_blitz": {
    "last": {
-    "rating": 333,
-    "date": 1798385757,
-    "rd": 72
+    "rating": 375,
+    "date": 1798428079,
+    "rd": 68
    },
    "best": {
     "rating": 1200,
@@ -98,7 +98,7 @@
     "game": "https://www.chess.com/game/live/4519251218"
    },
    "record": {
-    "win": 194,
+    "win": 197,
     "loss": 215,
     "draw": 9
    }
